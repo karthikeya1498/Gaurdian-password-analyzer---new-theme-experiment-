@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@theme {
+  --color-cream-50: #FDFBF7;
+  --color-cream-100: #FAF6F0;
+  --color-cream-200: #F4ECE1;
+  --color-cream-300: #E8DCC4;
+  --color-cream-400: #DACBAA;
+
+  --color-lavender-50: #FAF8FC;
+  --color-lavender-100: #F3EEF9;
+  --color-lavender-200: #E8DFF5;
+  --color-lavender-300: #D6C7EC;
+  --color-lavender-400: #B8A4C9;
+  --color-lavender-500: #9E84B5;
+  --color-lavender-600: #81659B;
+  --color-lavender-700: #644A7E;
+  --color-lavender-800: #49325F;
+  --color-lavender-900: #2E1C3F;
+
+  --color-vintage-charcoal: #2A2A2A;
+  --color-vintage-sage: #B5C4B1;
+  --color-vintage-terracotta: #D4A373;
+  --color-vintage-rose: #E8AEB7;
+
+  --font-sans: 'Outfit', 'Inter', 'ui-sans-serif', 'system-ui', -apple-system, sans-serif;
+}
+
+body {
+  background-color: #FAF6F0;
+  color: #2A2A2A;
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom sketch-style border utility */
+.border-sketch-1 {
+  border: 2.5px solid #2A2A2A;
+  border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+}
+
+.border-sketch-2 {
+  border: 2.5px solid #2A2A2A;
+  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+}
+
+.border-sketch-3 {
+  border: 2px solid #2A2A2A;
+  border-radius: 20px 10px 30px 12px/14px 25px 12px 30px;
+}
+
+/* Hand-shaded patterns using linear gradients */
+.bg-sketch-shade {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(42, 42, 42, 0.04) 10px,
+    rgba(42, 42, 42, 0.04) 11px
+  );
+}
+
+.bg-sketch-shade-lavender {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 8px,
+    rgba(184, 164, 201, 0.12) 8px,
+    rgba(184, 164, 201, 0.12) 10px
+  );
+}
+
+/* Sketchy input highlight */
+.input-sketch {
+  border: 2.5px solid #2A2A2A;
+  background-color: #FAF6F0;
+  border-radius: 12px 8px 14px 10px/10px 14px 8px 12px;
+  transition: all 0.2s ease-in-out;
+}
+
+.input-sketch:focus {
+  outline: none;
+  border-color: #81659B;
+  box-shadow: 4px 4px 0px 0px #B8A4C9;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF6F0;
+  border-left: 2px solid #2A2A2A;
+}
+::-webkit-scrollbar-thumb {
+  background: #B8A4C9;
+  border: 2px solid #2A2A2A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9E84B5;
+}
+
+/* Sketchy wiggly animation */
+@keyframes sketch-wiggle {
+  0% { border-radius: 255px 15px 225px 15px/15px 225px 15px 255px; }
+  50% { border-radius: 240px 20px 210px 25px/20px 215px 25px 240px; }
+  100% { border-radius: 255px 15px 225px 15px/15px 225px 15px 255px; }
+}
+
+.animate-wiggle-sketch:hover {
+  animation: sketch-wiggle 1.5s ease-in-out infinite alternate;
+}
